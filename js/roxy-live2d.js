@@ -22,7 +22,7 @@
     ],
     menus: {
       disable: false,
-      items: (defaultItems) => defaultItems.filter((item) => item.id !== 'SwitchModel')
+      items: (defaultItems) => defaultItems.filter((item) => item.id === 'Rest')
     },
     statusBar: {
       disable: false,
