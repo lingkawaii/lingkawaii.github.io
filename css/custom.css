@@ -343,3 +343,8 @@
       height: 100lvh;
     }
   }
+
+  /* 洛琪希看板娘左移避开右下角设置/回到顶部按钮 */
+  #oml2d-stage {
+    right: 48px !important;
+  }
