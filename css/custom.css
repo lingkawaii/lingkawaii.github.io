@@ -337,9 +337,12 @@
     background-color: #152238;
   }
 
-  /* 手机端锁定 100lvh 防止地址栏伸缩时背景跳动 */
+  /* 手机端 / 竖屏自动切换本地竖屏壁纸，锁定 100lvh 防止地址栏伸缩时背景跳动 */
   @media (max-width: 768px), (orientation: portrait) {
     #web_bg {
       height: 100lvh;
+      background-image: url(/img/bg-mobile.webp) !important;
+      background-position: center center !important;
+      background-size: cover !important;
     }
   }
